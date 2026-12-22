@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-single/
+shots/
+public/thumbs/
+*.tsbuildinfo
+.DS_Store
+.vite/
+.claude/
+docs/
+README.md
+NOTICE.md
+install.sh

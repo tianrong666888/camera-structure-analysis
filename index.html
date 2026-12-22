@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f0e7" />
+    <title>相机结构解析</title>
+    <script>
+      // 直接打开本文件时默认进入相机图版，并保持目录/说明可通过按钮打开。
+      try {
+        if (!location.hash) location.hash = '#slr';
+        localStorage.setItem('gewu-catalogue-seen', '1');
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
